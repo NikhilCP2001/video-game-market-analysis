@@ -1,18 +1,16 @@
 # Video Game Market Analysis
+
 ## Overview
 
 This project was created as the **final project for CS50's Introduction to Databases with SQL (CS50 SQL)**.
 
-It stores and analyses video game sales data from the VGChartz 2024 dataset available on [Kaggle](https://www.kaggle.com/datasets/asaniczka/video-game-sales-2024) obtained through Maven Analytics.
-The CSV dataset contains box art image URLs, game titles, consoles, genres, publishers, developers, critic scores, total sales, regional sales, release dates, and last update dates.
+It analyses video game sales data from the VGChartz 2024 dataset available on [Kaggle](https://www.kaggle.com/datasets/asaniczka/video-game-sales-2024), obtained through Maven Analytics.
 
-To reduce redundancy and improve data integrity, the database is normalised into five related tables. Separate lookup tables are created to store consoles, genres, publishers, and developers, while the `games` table references them through foreign keys. The box art image column is dropped because it is not required for the analyses performed in this project.
+The project includes a relational database designed using MySQL and an interactive Power BI dashboard to explore global game sales across publishers, developers, genres, consoles, and regions.
 
-Since the CSV file stores publisher, developer, genre, and console names as text values, these are replaced with their corresponding IDs after the data is imported to establish relationships with their respective lookup tables.
+The database is normalised into five related tables to reduce redundancy and improve data integrity. SQL queries and views are used for data analysis, while Power BI is used to present the findings through interactive visualisations.
 
-SQL views are also created to simplify common analytical queries.
-
-**This project was built using MySQL 8.0 and MySQL Workbench.**
+**Tools:** MySQL 8.0, MySQL Workbench, Power BI
 
 ## Relationship Diagram
 
@@ -148,6 +146,12 @@ The dataset contains approximately **64,000** video game records, including game
 ## Limitations
 
 The dataset contains many games with missing or unrecorded values, particularly for sales and critic scores. Additionally, over 46,000 games have zero recorded total sales, which likely represents unavailable sales information rather than actual zero sales. These limitations may affect the accuracy of certain analyses.
+
+## Power BI Dashboard
+
+An interactive four-page dashboard was developed using Power BI to analyse global video game sales.
+
+[View Power BI Dashboard and Screenshots](Power%20BI/README.md)
 
 ## Author
 
